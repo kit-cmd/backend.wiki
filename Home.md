@@ -27,7 +27,6 @@
 - Kurento Media Server
 - AWS
 - github Action
----
 
 ## 역할 분담
 ### [박규현](https://github.com/freemoon99)
