@@ -31,14 +31,12 @@
 
 ## 역할 분담
 ### [박규현](https://github.com/freemoon99)
-- 유저 기능
-- 사용자 커스텀 알림 기능
-- 위치 기반 실시간 재난 정보 제공 기능
+- 유저 서버
+- 알림 서버
 
 ### [전용현](https://github.com/Raccooon98)
-- 재난 정보 알림 기능
-- 대피소 안내 기능
-- 재난 정보 예측 기능
+- 재난 예측 서버
+- 대피소 정보 서버
 
 <!-- Icon Refernces -->
 [daki]: https://github.com/kit-cmd/.github/assets/102667851/99626d45-e9bd-4d0a-8a93-13416e4238e5
