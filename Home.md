@@ -18,13 +18,11 @@
 - Spring MVC
 - Spring Data JPA
 - Spring Security
-- Spring Integration
 
 ### Infrastructure
 - MySQL
 - MongoDB
 - Redis
-- Kurento Media Server
 - AWS
 - github Action
 
