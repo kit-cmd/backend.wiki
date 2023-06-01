@@ -1,13 +1,12 @@
-# CMD
 ## ✨프로젝트 관련 문서
-[🎨디자인 및 기획](https://www.figma.com/file/5HZ30cgWwvfY8S7pWO2xr7/view-code?type=design&node-id=0%3A1&t=2d5U6VjEGoj2j5IW-1)<br/>
-[📝노션](https://working-space-lsh.notion.site/ViewCode-263b90542a0a436894eab25021966efc)
+[📌PMP 문서](https://github.com/kit-cmd/.github/files/11522099/CMD.pptx) <br/>
+[📒노션 페이지](https://www.notion.so/ICT-d4c12cd695e646348ff91f7086f911c4) <br/>
+[📌백엔드 백로그](https://breezy-almond-667.notion.site/dcc96fb1a05849e3839c2d502e29a33e) <br/>
 
 ## 💾개발 기록
 <div markdown="1">
-[[✍ 예시|✍예시]] <br/>
+[[✍ 백엔드 아키텍처 설계|✍백엔드 아키텍처 설계]] <br/>
 </div>
-
 
 ## 📑주간 회고
 <details>
